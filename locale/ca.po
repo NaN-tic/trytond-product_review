@@ -147,3 +147,15 @@ msgstr "Tipus de revisions"
 msgctxt "view:product.template:"
 msgid "Review"
 msgstr "Revisió"
+
+msgctxt "model:product.review,string:"
+msgid "Product Review"
+msgstr "Revisió de producte"
+
+msgctxt "model:product.review.type,string:"
+msgid "Product Review Type"
+msgstr "Tipus de revisió de producte"
+
+msgctxt "model:product.template-product.review.type,string:"
+msgid "Product Template - Product Review Type"
+msgstr "Plantilla - Tipus de revisió"

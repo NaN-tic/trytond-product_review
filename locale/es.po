@@ -143,3 +143,19 @@ msgstr "Tipos de revisión"
 msgctxt "view:product.template:"
 msgid "Review"
 msgstr "Revisión"
+
+msgctxt "model:ir.cron,name:"
+msgid "Products Review"
+msgstr "Revisión de productos"
+
+msgctxt "model:product.review,string:"
+msgid "Product Review"
+msgstr "Revisión del producto"
+
+msgctxt "model:product.review.type,string:"
+msgid "Product Review Type"
+msgstr "Tipo de revisión del producto"
+
+msgctxt "model:product.template-product.review.type,string:"
+msgid "Product Template - Product Review Type"
+msgstr "Plantilla - Tipo de revisión"
